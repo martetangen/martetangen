@@ -34,7 +34,7 @@ Development and launch of native iOS and Android applications for UKA i Ås 2026
 - Technical project management
 - App deployment and release management
 
-**Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose & Firebase
+**Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose, Firebase (Cloud Firestore, Cloud Messaging & Remote Config)
 
 **Download:**
 
