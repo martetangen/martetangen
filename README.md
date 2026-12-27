@@ -42,6 +42,8 @@ Development and launch of native iOS and Android applications for the student so
 
 **Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose & Firebase
 
+**Status:** In development
+
 ### GravCare — Digital Service Platform
 
 Independent entrepreneurial project focused on developing a digital platform for grave maintenance services.
