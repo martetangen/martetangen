@@ -14,7 +14,7 @@ My interests lie at the intersection of business, technology, artificial intelli
 **Norwegian University of Life Sciences (NMBU)**
 
 - MSc in Industrial Economics and Technology Management | 2026 – Present
-- BSc in Economics, Management and IT | 2022 – 2025
+- BSc in Economics, Management and IT | 2022 – 2026
 
 **Hawaiʻi Pacific University (HPU)**
 
