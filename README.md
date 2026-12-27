@@ -36,6 +36,9 @@ Development and launch of native iOS and Android applications for UKA i Ås 2026
 
 **Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose & Firebase
 
+[![App Store](https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6762355759)
+[![Google Play](https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=no.uka.aas)
+
 ### Studentsamfunnet i Ås — Mobile Application
 
 Development and launch of native iOS and Android applications for the student society at NMBU.
