@@ -98,9 +98,9 @@ Independent entrepreneurial project focused on developing a digital platform for
 
 ---
 
-## 📊 Professional Experience
+## 📊 Experience
 
-Professional experience in accounting, combined with technical project management and software development.
+Experience in accounting, combined with technical project management and software development.
 
 - Financial operations and accounting
 - Invoice processing and reconciliation
