@@ -120,10 +120,9 @@ Professional experience in accounting, combined with technical project managemen
 
 ## 💡 Areas of Interest
 
-- Business Strategy & Management Consulting
 - Artificial Intelligence
 - Digital Transformation
-- Finance & Financial Technology
+- Finance
 - Software & Product Development
 - Project Management
 
