@@ -145,12 +145,11 @@ Professional experience in accounting and financial operations, complemented by 
 
 ## 💡 Areas of Interest
 
-- Artificial Intelligence & Emerging Technologies
+- Artificial Intelligence
 - Digital Transformation
 - Business Strategy & Finance
 - Software & Product Development
 - Project Management
-- Entrepreneurship
 
 ---
 
