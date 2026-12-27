@@ -1,11 +1,13 @@
 
 # Hi, I'm Marte Tangen 👋
 
-**Industrial Economics & Technology Management | Software Development | Business & Technology**
+**Industrial Economics | Software & Product Development | Business & Technology**
 
-I am an MSc student in Industrial Economics and Technology Management at the Norwegian University of Life Sciences (NMBU), with a completed BSc in Economics, Management and IT.
+MSc student in Industrial Economics and Technology Management at the Norwegian University of Life Sciences (NMBU), with a completed BSc in Economics, Management and IT.
 
-My interests lie at the intersection of business, technology, artificial intelligence and digital transformation. I combine professional experience in accounting with hands-on experience in software development and technical project management.
+I combine professional experience in accounting with hands-on experience in software development, technical project management and digital product development.
+
+My interests lie at the intersection of business, technology, artificial intelligence and digital transformation.
 
 ---
 
@@ -28,6 +30,8 @@ My interests lie at the intersection of business, technology, artificial intelli
 
 Development and launch of native iOS and Android applications for UKA i Ås 2026.
 
+Areas of contribution:
+
 - Native mobile application development
 - UI/UX design and prototyping
 - Backend development and integration
@@ -36,6 +40,8 @@ Development and launch of native iOS and Android applications for UKA i Ås 2026
 
 **Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose, Firebase (Cloud Firestore, Cloud Messaging & Remote Config)
 
+**Status:** Released
+
 **Download:**
 
 [![App Store](https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6762355759)
@@ -43,9 +49,9 @@ Development and launch of native iOS and Android applications for UKA i Ås 2026
 
 ### Studentsamfunnet i Ås — Mobile Application
 
-Development and launch of native iOS and Android applications for the student society at NMBU.
+Ongoing development of native iOS and Android applications for the student society at NMBU.
 
-**Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose & Firebase
+**Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose, Firebase (Cloud Firestore, Cloud Messaging & Remote Config)
 
 **Status:** In development
 
@@ -53,12 +59,23 @@ Development and launch of native iOS and Android applications for the student so
 
 Independent entrepreneurial project focused on developing a digital platform for grave maintenance services.
 
+The project combines business development, digital service design and AI-assisted web development.
+
+**Status:** In development
+
+### Mestring for alle — Educational Platform
+
+Independent project focused on inclusive physical education and accessible activity resources.
+
+The project combines digital product design and AI-assisted web development.
+
 **Status:** In development
 
 ---
 
-
 ## 💻 Tech Stack
+
+Technologies and tools used across academic, collaborative and independent projects, including AI-assisted development.
 
 ### iOS Development
 
@@ -73,9 +90,9 @@ Independent entrepreneurial project focused on developing a digital platform for
 ### Backend & Cloud Services
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Firebase Remote Config](https://img.shields.io/badge/Remote_Config-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Firebase Cloud Messaging](https://img.shields.io/badge/Cloud_Messaging_(FCM)-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase Cloud Messaging](https://img.shields.io/badge/Cloud_Messaging_(FCM)-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase Remote Config](https://img.shields.io/badge/Remote_Config-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ### Programming & Numerical Computing
 
@@ -108,21 +125,19 @@ Independent entrepreneurial project focused on developing a digital platform for
 
 ---
 
-## 📊 Experience
+## 📊 Business & Professional Experience
 
-Experience in accounting, combined with technical project management and software development.
+Professional experience in accounting and financial operations, complemented by experience in technical project management and digital product development.
 
-- Financial operations and accounting
+- Accounting and financial operations
 - Invoice processing and reconciliation
 - ERP systems and digital workflows
 - Technical project management
-- Mobile application development
-- UI/UX design and product development
-- AI-assisted software development
+- Digital product development
 
-### Business & Financial Systems
+**Business & Financial Systems**
 
-![Visma](https://img.shields.io/badge/Visma_Business-003B71?style=for-the-badge)
+![Visma Business](https://img.shields.io/badge/Visma_Business-003B71?style=for-the-badge)
 ![Semine](https://img.shields.io/badge/Semine-181717?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
@@ -130,14 +145,16 @@ Experience in accounting, combined with technical project management and softwar
 
 ## 💡 Areas of Interest
 
-- Artificial Intelligence
+- Artificial Intelligence & Emerging Technologies
 - Digital Transformation
-- Finance
+- Business Strategy & Finance
 - Software & Product Development
 - Project Management
+- Entrepreneurship
 
 ---
 
 ## 🤝 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marte%20Tangen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marte-tangen/)
+
