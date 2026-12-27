@@ -126,7 +126,6 @@ Professional experience in accounting, combined with technical project managemen
 - Finance & Financial Technology
 - Software & Product Development
 - Project Management
-- Entrepreneurship
 
 ---
 
