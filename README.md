@@ -71,9 +71,12 @@ Independent entrepreneurial project focused on developing a digital platform for
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-### Backend
+### Backend & Cloud Services
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase Remote Config](https://img.shields.io/badge/Remote_Config-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase Cloud Messaging](https://img.shields.io/badge/Cloud_Messaging_(FCM)-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ### Additional Programming Experience
 
