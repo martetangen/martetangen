@@ -63,14 +63,6 @@ The project combines business development, digital service design and AI-assiste
 
 **Status:** In development
 
-### Mestring for alle — Educational Platform
-
-Independent project focused on inclusive physical education and accessible activity resources.
-
-The project combines digital product design and AI-assisted web development.
-
-**Status:** In development
-
 ---
 
 ## 💻 Tech Stack
