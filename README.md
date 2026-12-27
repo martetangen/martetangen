@@ -42,6 +42,10 @@ Areas of contribution:
 
 **Status:** Released
 
+**GitHub Organization:** [Studentsamfunnet i Ås](https://github.com/samfunnetiaas)
+
+**Repositories (private):** [iOS](https://github.com/samfunnetiaas/uka-i-aas-ios) | [Android](https://github.com/samfunnetiaas/uka-i-aas-android)
+
 **Download:**
 
 [![App Store](https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6762355759)
