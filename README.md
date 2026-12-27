@@ -29,7 +29,8 @@ My interests lie at the intersection of business, technology, artificial intelli
 Development and launch of native iOS and Android applications for UKA i Ås 2026.
 
 - Native mobile application development
-- UI/UX design
+- UI/UX design and prototyping
+- Backend development and integration
 - Technical project management
 - App deployment and release management
 
@@ -37,13 +38,13 @@ Development and launch of native iOS and Android applications for UKA i Ås 2026
 
 ### Studentsamfunnet i Ås — Mobile Application
 
-Development of native mobile applications for the student society at NMBU.
+Development and launch of native iOS and Android applications for the student society at NMBU.
 
 **Technologies:** Swift, SwiftUI, Kotlin, Jetpack Compose & Firebase
 
 ### GravCare — Digital Service Platform
 
-Independent project focused on developing a digital platform for grave maintenance services.
+Independent entrepreneurial project focused on developing a digital platform for grave maintenance services.
 
 **Status:** In development
 
@@ -57,23 +58,42 @@ Independent project focused on inclusive physical education and accessible activ
 
 ## 💻 Tech Stack
 
-### Mobile Development
+### iOS Development
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+
+### Android Development
+
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-### Programming & Backend
+### Backend
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### Development & Design Tools
+### Additional Programming Experience
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Design & Prototyping
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+### Version Control & Collaboration
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+### AI-Assisted Development
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-181717?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
@@ -87,6 +107,13 @@ Professional experience in accounting, combined with technical project managemen
 - Technical project management
 - Mobile application development
 - UI/UX design and product development
+- AI-assisted software development
+
+### Business & Financial Systems
+
+![Visma](https://img.shields.io/badge/Visma_Business-003B71?style=for-the-badge)
+![Semine](https://img.shields.io/badge/Semine-181717?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
@@ -95,8 +122,9 @@ Professional experience in accounting, combined with technical project managemen
 - Business Strategy & Management Consulting
 - Artificial Intelligence
 - Digital Transformation
-- Financial Technology
+- Finance & Financial Technology
 - Software & Product Development
+- Project Management
 - Entrepreneurship
 
 ---
@@ -104,4 +132,3 @@ Professional experience in accounting, combined with technical project managemen
 ## 🤝 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marte%20Tangen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marte-tangen/)
-[![GitHub](https://img.shields.io/badge/GitHub-martetangen-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martetangen)
