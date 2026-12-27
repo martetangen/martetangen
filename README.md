@@ -48,12 +48,6 @@ Independent entrepreneurial project focused on developing a digital platform for
 
 **Status:** In development
 
-### Mestring for alle — Educational Platform
-
-Independent project focused on inclusive physical education and accessible activity resources.
-
-**Status:** In development
-
 ---
 
 ## 💻 Tech Stack
